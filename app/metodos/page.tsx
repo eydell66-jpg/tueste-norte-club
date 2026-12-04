@@ -12,7 +12,7 @@ const metodos = [
     },
      {
         slug: 'espresso',
-        nombre: 'Escpresso',
+        nombre: 'Espresso',
         descripcion: 'Café concentrado, intenso y con cuerpo.',
     },
     {
