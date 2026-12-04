@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import { cafes } from '../data/cafes';
 import EtiquetaTueste from '../components/EtiquetaTueste';
+import BotonFavorito from '../components/BotonFavorito';
+
 
 export default function CatalogoCafes() {
     return (
@@ -27,6 +29,7 @@ export default function CatalogoCafes() {
                         </p>
                         <div className='mt-4'>
                             <EtiquetaTueste tueste={cafe.tueste} />
+                            <BotonFavorito />
                         </div>
                         <p className='mt-4 text-lg font-bold text-amber-800'>
                             {cafe.precio.toFixed(2)} €

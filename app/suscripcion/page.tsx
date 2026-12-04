@@ -1,4 +1,4 @@
-
+import SelectorBolsas from '../components/SelectorBolsas';
 export default function PaginaSuscripcion() {
   return (
     <section className="space-y-6 p-4 sm:p-6">
@@ -33,7 +33,7 @@ export default function PaginaSuscripcion() {
       <div className="grid gap-4 sm:grid-cols-2">
         <article className="rounded-xl border border-stone-200 bg-white p-5">
           <p className="text-sm text-amber-800">Cuota mensual</p>
-          <p className="mt-2 text-2xl font-bold text-stone-500">24,90 €</p>
+          <p className="mt-2 text-2xl font-bold text-stone-600">24,90 €</p>
         </article>
 
         <article className="rounded-xl border border-stone-200 bg-white p-5">
@@ -53,6 +53,7 @@ export default function PaginaSuscripcion() {
           <p className="text-sm text-amber-800">Frecuencia</p>
           <p className="mt-2 text-2xl font-bold text-stone-600">Mensual</p>
         </article>
+        <SelectorBolsas />
       </div>
 
       {/* Próximo envío */}
