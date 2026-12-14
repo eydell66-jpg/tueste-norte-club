@@ -16,7 +16,7 @@ export const clientes = sqliteTable('clientes', {
   id: integer('id').primaryKey({ autoIncrement: true }),
   nombre: text('nombre').notNull(),
   email: text('email').notNull().unique(),
-    userId: text('user_id').references(() => user.id),
+    userId: text('user_id').unique().references(() => user.id),
 
   planId: integer('plan_id')
     .notNull()
@@ -51,6 +51,10 @@ export const planesRelations = relations(planes, ({ many }) => ({
 }));
 
 export const clientesRelations = relations(clientes, ({ one, many }) => ({
+ user: one(user, {
+    fields: [clientes.userId],
+    references: [user.id],
+ }),
   plan: one(planes, {
     fields: [clientes.planId],
     references: [planes.id],

@@ -1,6 +1,4 @@
-export async function GET() {
-  return Response.json({
-    mensaje: 'Tueste Norte Club API funcionando',
-    estado: 'correcto',
-  });
-}
+import { auth } from "@/lib/auth";
+import { toNextJsHandler } from "better-auth/next-js";
+
+export const { GET, POST } = toNextJsHandler(auth);
