@@ -1,11 +1,15 @@
-import { db } from '@/db';
+import { getDb } from '@/db';
 import { planes, clientes } from '@/db/schema';
 import { registrarCliente } from './actions';
 import { BotonEnviar } from './Boton-Enviar';
 
+
+
 export default async function PaginaClientes() {
-   const listaPlanes = await db.select().from(planes);
+  const db = await getDb(); 
+  const listaPlanes = await db.select().from(planes);
    const listaClientes = await db.select().from(clientes);
+   
 
   return (
     <main className="mx-auto max-w-3xl px-6 py-12">
