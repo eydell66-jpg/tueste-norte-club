@@ -10,6 +10,7 @@ CREATE TABLE `clientes` (
 );
 --> statement-breakpoint
 CREATE UNIQUE INDEX `clientes_email_unique` ON `clientes` (`email`);--> statement-breakpoint
+CREATE UNIQUE INDEX `clientes_user_id_unique` ON `clientes` (`user_id`);--> statement-breakpoint
 CREATE TABLE `pedidos` (
 	`id` integer PRIMARY KEY AUTOINCREMENT NOT NULL,
 	`cliente_id` integer NOT NULL,
