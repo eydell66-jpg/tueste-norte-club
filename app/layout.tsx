@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { AuthNav } from "@/components/auth-nav";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -50,6 +51,14 @@ export default function RootLayout({
               >
                 Entradas
               </Link>
+              <Link
+                href="/ejercicios/ejercicio-2/metodos"
+                className="hover:text-amber-800"
+              >
+                Metodos
+              </Link>
+              
+              <AuthNav />
             </div>
           </nav>
         </header>
