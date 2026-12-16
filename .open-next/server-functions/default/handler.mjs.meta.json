@@ -4916,7 +4916,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/chunks/ssr/[root-of-the-server]__1_t9gt16-_ivu._.js": {
-      "bytes": 2581,
+      "bytes": 3414,
       "imports": [
         {
           "path": "crypto",
@@ -9893,7 +9893,7 @@
           "bytesInOutput": 1661
         },
         ".open-next/server-functions/default/.next/server/chunks/ssr/[root-of-the-server]__1_t9gt16-_ivu._.js": {
-          "bytesInOutput": 2702
+          "bytesInOutput": 3545
         },
         ".open-next/server-functions/default/.next/server/chunks/ssr/[root-of-the-server]__1so-5f7zwj67q._.js": {
           "bytesInOutput": 2586
@@ -10238,7 +10238,7 @@
           "bytesInOutput": 79157
         }
       },
-      "bytes": 5062226
+      "bytes": 5063069
     }
   }
 }
