@@ -1,0 +1,23 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/auth/[...all]/route": "/api/auth/[...all]",
+  "/api/authtest/route": "/api/authtest",
+  "/api/dbtest/route": "/api/dbtest",
+  "/api/health/route": "/api/health",
+  "/api/ping/route": "/api/ping",
+  "/cafes/[slug]/page": "/cafes/[slug]",
+  "/cafes/page": "/cafes",
+  "/club/clientes/page": "/club/clientes",
+  "/club/page": "/club",
+  "/club/pedidos/page": "/club/pedidos",
+  "/ejercicios/ejercicio-1/page": "/ejercicios/ejercicio-1",
+  "/ejercicios/ejercicio-2/metodos/[slug]/page": "/ejercicios/ejercicio-2/metodos/[slug]",
+  "/ejercicios/ejercicio-2/metodos/page": "/ejercicios/ejercicio-2/metodos",
+  "/ejercicios/ejercicio-2/page": "/ejercicios/ejercicio-2",
+  "/ejercicios/ejercicio-3/entradas/page": "/ejercicios/ejercicio-3/entradas",
+  "/favicon.ico/route": "/favicon.ico",
+  "/login/page": "/login",
+  "/page": "/",
+  "/registro/page": "/registro"
+}

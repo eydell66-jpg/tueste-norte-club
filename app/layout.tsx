@@ -26,9 +26,9 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="es"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
+      lang="es"className="h-full antialiased">
+    
+    
       <body className="min-h-full flex flex-col bg-stone-50 text-stone-900">
         <header className="border-b border-stone-200 bg-white">
           <nav className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-6 py-5">

@@ -1,0 +1,23 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/auth/[...all]/route": "app/api/auth/[...all]/route.js",
+  "/api/authtest/route": "app/api/authtest/route.js",
+  "/api/dbtest/route": "app/api/dbtest/route.js",
+  "/api/health/route": "app/api/health/route.js",
+  "/api/ping/route": "app/api/ping/route.js",
+  "/cafes/[slug]/page": "app/cafes/[slug]/page.js",
+  "/cafes/page": "app/cafes/page.js",
+  "/club/clientes/page": "app/club/clientes/page.js",
+  "/club/page": "app/club/page.js",
+  "/club/pedidos/page": "app/club/pedidos/page.js",
+  "/ejercicios/ejercicio-1/page": "app/ejercicios/ejercicio-1/page.js",
+  "/ejercicios/ejercicio-2/metodos/[slug]/page": "app/ejercicios/ejercicio-2/metodos/[slug]/page.js",
+  "/ejercicios/ejercicio-2/metodos/page": "app/ejercicios/ejercicio-2/metodos/page.js",
+  "/ejercicios/ejercicio-2/page": "app/ejercicios/ejercicio-2/page.js",
+  "/ejercicios/ejercicio-3/entradas/page": "app/ejercicios/ejercicio-3/entradas/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/registro/page": "app/registro/page.js"
+}

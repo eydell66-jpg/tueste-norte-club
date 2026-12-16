@@ -1,0 +1,178 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/auth/[...all]",
+      "regex": "^/api/auth/(.+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPall": "nxtPall"
+      },
+      "namedRegex": "^/api/auth/(?<nxtPall>.+?)(?:/)?$"
+    },
+    {
+      "page": "/cafes/[slug]",
+      "regex": "^/cafes/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/cafes/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/ejercicios/ejercicio-2/metodos/[slug]",
+      "regex": "^/ejercicios/ejercicio\\-2/metodos/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/ejercicios/ejercicio\\-2/metodos/(?<nxtPslug>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/api/authtest",
+      "regex": "^/api/authtest(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/authtest(?:/)?$"
+    },
+    {
+      "page": "/api/dbtest",
+      "regex": "^/api/dbtest(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/dbtest(?:/)?$"
+    },
+    {
+      "page": "/api/health",
+      "regex": "^/api/health(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/health(?:/)?$"
+    },
+    {
+      "page": "/api/ping",
+      "regex": "^/api/ping(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/ping(?:/)?$"
+    },
+    {
+      "page": "/cafes",
+      "regex": "^/cafes(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/cafes(?:/)?$"
+    },
+    {
+      "page": "/club",
+      "regex": "^/club(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/club(?:/)?$"
+    },
+    {
+      "page": "/club/clientes",
+      "regex": "^/club/clientes(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/club/clientes(?:/)?$"
+    },
+    {
+      "page": "/club/pedidos",
+      "regex": "^/club/pedidos(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/club/pedidos(?:/)?$"
+    },
+    {
+      "page": "/ejercicios/ejercicio-1",
+      "regex": "^/ejercicios/ejercicio\\-1(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/ejercicios/ejercicio\\-1(?:/)?$"
+    },
+    {
+      "page": "/ejercicios/ejercicio-2",
+      "regex": "^/ejercicios/ejercicio\\-2(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/ejercicios/ejercicio\\-2(?:/)?$"
+    },
+    {
+      "page": "/ejercicios/ejercicio-2/metodos",
+      "regex": "^/ejercicios/ejercicio\\-2/metodos(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/ejercicios/ejercicio\\-2/metodos(?:/)?$"
+    },
+    {
+      "page": "/ejercicios/ejercicio-3/entradas",
+      "regex": "^/ejercicios/ejercicio\\-3/entradas(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/ejercicios/ejercicio\\-3/entradas(?:/)?$"
+    },
+    {
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/registro",
+      "regex": "^/registro(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/registro(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

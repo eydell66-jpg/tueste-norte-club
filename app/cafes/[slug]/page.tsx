@@ -10,6 +10,10 @@ interface Props {
   }>;
 }
 
+export function generateStaticParams() {
+  return cafes.map((c) => ({ slug: c.slug }));
+}
+
 export default async function DetalleCafe({ params }: Props) {
   const { slug } = await params;
 

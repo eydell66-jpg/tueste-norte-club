@@ -1,4 +1,3 @@
-
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { metodos } from '@/data/metodos';
@@ -7,6 +6,10 @@ interface Props {
   params: Promise<{
     slug: string;
   }>;
+}
+
+export function generateStaticParams() {
+  return metodos.map((m) => ({ slug: m.slug }));
 }
 
 export default async function DetalleMetodo({ params }: Props) {

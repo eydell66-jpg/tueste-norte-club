@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcafes\u002F[slug]","\u002Fejercicios\u002Fejercicio-2\u002Fmetodos\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
