@@ -8,6 +8,10 @@
     "directory": ".open-next/assets",
     "binding": "ASSETS"
   },
+  "workers_dev": true,
+  "vars": {
+    "BETTER_AUTH_URL": "https://tueste-norte-club.fernanda-tueste.workers.dev"
+  },
   "d1_databases": [
     {
       "binding": "DB",

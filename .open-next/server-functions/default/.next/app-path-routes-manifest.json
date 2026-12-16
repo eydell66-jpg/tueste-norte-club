@@ -2,8 +2,6 @@
   "/_global-error/page": "/_global-error",
   "/_not-found/page": "/_not-found",
   "/api/auth/[...all]/route": "/api/auth/[...all]",
-  "/api/authtest/route": "/api/authtest",
-  "/api/dbtest/route": "/api/dbtest",
   "/api/health/route": "/api/health",
   "/api/ping/route": "/api/ping",
   "/cafes/[slug]/page": "/cafes/[slug]",

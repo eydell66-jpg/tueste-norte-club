@@ -67,18 +67,6 @@
       "namedRegex": "^/_not\\-found(?:/)?$"
     },
     {
-      "page": "/api/authtest",
-      "regex": "^/api/authtest(?:/)?$",
-      "routeKeys": {},
-      "namedRegex": "^/api/authtest(?:/)?$"
-    },
-    {
-      "page": "/api/dbtest",
-      "regex": "^/api/dbtest(?:/)?$",
-      "routeKeys": {},
-      "namedRegex": "^/api/dbtest(?:/)?$"
-    },
-    {
       "page": "/api/health",
       "regex": "^/api/health(?:/)?$",
       "routeKeys": {},

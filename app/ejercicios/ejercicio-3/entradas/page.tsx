@@ -4,26 +4,33 @@ type Entrada = {
 };
 
 export default async function PaginaEntradas() {
-  const res = await fetch(
-    'http://localhost/tueste-norte-wp/wp-json/wp/v2/posts?per_page=10',
-    { cache: 'no-store' }
-  );
+  let entradas: Entrada[] = [];
 
-  if (!res.ok) {
-    throw new Error('No se pudieron cargar las entradas');
+  try {
+    const res = await fetch(
+      'http://localhost/tueste-norte-wp/wp-json/wp/v2/posts?per_page=10',
+      { cache: 'no-store' }
+    );
+    if (res.ok) {
+      entradas = await res.json();
+    }
+  } catch {
+    // WordPress no está disponible (por ejemplo, en producción)
   }
-
-  const entradas: Entrada[] = await res.json();
 
   return (
     <main>
       <h1>Últimas entradas del blog</h1>
 
-      {entradas.map((entrada) => (
-        <article key={entrada.id}>
-          <h2>{entrada.title.rendered}</h2>
-        </article>
-      ))}
+      {entradas.length === 0 ? (
+        <p>El blog no está disponible en este momento.</p>
+      ) : (
+        entradas.map((entrada) => (
+          <article key={entrada.id}>
+            <h2>{entrada.title.rendered}</h2>
+          </article>
+        ))
+      )}
     </main>
   );
 }
