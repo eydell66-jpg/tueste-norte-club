@@ -7,14 +7,14 @@ globalThis.__BUILD_MANIFEST = {
     "static/chunks/0cz1d0mv5g_q7.js"
   ],
   "lowPriorityFiles": [
-    "static/QzVjh5Knard3XBMFe5QPU/_buildManifest.js",
-    "static/QzVjh5Knard3XBMFe5QPU/_ssgManifest.js",
-    "static/QzVjh5Knard3XBMFe5QPU/_clientMiddlewareManifest.js"
+    "static/qzDd_g7vTZ8yzJqITxAAK/_buildManifest.js",
+    "static/qzDd_g7vTZ8yzJqITxAAK/_ssgManifest.js",
+    "static/qzDd_g7vTZ8yzJqITxAAK/_clientMiddlewareManifest.js"
   ],
   "rootMainFiles": [
     "static/chunks/34uj27_zmv66t.js",
-    "static/chunks/1xucwbih0mtfa.js",
-    "static/chunks/08l831gqaz6_a.js",
+    "static/chunks/2m7z1zbibcxn9.js",
+    "static/chunks/3hcdk62msjux9.js",
     "static/chunks/0rv3z29efv-iz.js",
     "static/chunks/turbopack-2lihmh2pdnr2x.js"
   ],
@@ -23,8 +23,8 @@ globalThis.__BUILD_MANIFEST = {
     "/page": {
       "otherChunks": [
         "static/chunks/34uj27_zmv66t.js",
-        "static/chunks/1xucwbih0mtfa.js",
-        "static/chunks/08l831gqaz6_a.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
         "static/chunks/0rv3z29efv-iz.js"
       ],
       "runtimeModuleIds": [
@@ -34,8 +34,8 @@ globalThis.__BUILD_MANIFEST = {
     "/_not-found/page": {
       "otherChunks": [
         "static/chunks/34uj27_zmv66t.js",
-        "static/chunks/1xucwbih0mtfa.js",
-        "static/chunks/08l831gqaz6_a.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
         "static/chunks/0rv3z29efv-iz.js"
       ],
       "runtimeModuleIds": [
@@ -45,8 +45,8 @@ globalThis.__BUILD_MANIFEST = {
     "/_global-error/page": {
       "otherChunks": [
         "static/chunks/34uj27_zmv66t.js",
-        "static/chunks/1xucwbih0mtfa.js",
-        "static/chunks/08l831gqaz6_a.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
         "static/chunks/0rv3z29efv-iz.js"
       ],
       "runtimeModuleIds": [
@@ -56,8 +56,8 @@ globalThis.__BUILD_MANIFEST = {
     "/cafes/page": {
       "otherChunks": [
         "static/chunks/34uj27_zmv66t.js",
-        "static/chunks/1xucwbih0mtfa.js",
-        "static/chunks/08l831gqaz6_a.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
         "static/chunks/0rv3z29efv-iz.js"
       ],
       "runtimeModuleIds": [
@@ -67,8 +67,8 @@ globalThis.__BUILD_MANIFEST = {
     "/cafes/[slug]/page": {
       "otherChunks": [
         "static/chunks/34uj27_zmv66t.js",
-        "static/chunks/1xucwbih0mtfa.js",
-        "static/chunks/08l831gqaz6_a.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
         "static/chunks/0rv3z29efv-iz.js"
       ],
       "runtimeModuleIds": [
@@ -78,19 +78,8 @@ globalThis.__BUILD_MANIFEST = {
     "/club/page": {
       "otherChunks": [
         "static/chunks/34uj27_zmv66t.js",
-        "static/chunks/1xucwbih0mtfa.js",
-        "static/chunks/08l831gqaz6_a.js",
-        "static/chunks/0rv3z29efv-iz.js"
-      ],
-      "runtimeModuleIds": [
-        94553
-      ]
-    },
-    "/club/clientes/page": {
-      "otherChunks": [
-        "static/chunks/34uj27_zmv66t.js",
-        "static/chunks/1xucwbih0mtfa.js",
-        "static/chunks/08l831gqaz6_a.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
         "static/chunks/0rv3z29efv-iz.js"
       ],
       "runtimeModuleIds": [
@@ -100,8 +89,19 @@ globalThis.__BUILD_MANIFEST = {
     "/club/pedidos/page": {
       "otherChunks": [
         "static/chunks/34uj27_zmv66t.js",
-        "static/chunks/1xucwbih0mtfa.js",
-        "static/chunks/08l831gqaz6_a.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
+        "static/chunks/0rv3z29efv-iz.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/club/suscripcion/page": {
+      "otherChunks": [
+        "static/chunks/34uj27_zmv66t.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
         "static/chunks/0rv3z29efv-iz.js"
       ],
       "runtimeModuleIds": [
@@ -111,8 +111,8 @@ globalThis.__BUILD_MANIFEST = {
     "/ejercicios/ejercicio-1/page": {
       "otherChunks": [
         "static/chunks/34uj27_zmv66t.js",
-        "static/chunks/1xucwbih0mtfa.js",
-        "static/chunks/08l831gqaz6_a.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
         "static/chunks/0rv3z29efv-iz.js"
       ],
       "runtimeModuleIds": [
@@ -122,8 +122,8 @@ globalThis.__BUILD_MANIFEST = {
     "/ejercicios/ejercicio-2/page": {
       "otherChunks": [
         "static/chunks/34uj27_zmv66t.js",
-        "static/chunks/1xucwbih0mtfa.js",
-        "static/chunks/08l831gqaz6_a.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
         "static/chunks/0rv3z29efv-iz.js"
       ],
       "runtimeModuleIds": [
@@ -133,8 +133,8 @@ globalThis.__BUILD_MANIFEST = {
     "/ejercicios/ejercicio-2/metodos/page": {
       "otherChunks": [
         "static/chunks/34uj27_zmv66t.js",
-        "static/chunks/1xucwbih0mtfa.js",
-        "static/chunks/08l831gqaz6_a.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
         "static/chunks/0rv3z29efv-iz.js"
       ],
       "runtimeModuleIds": [
@@ -144,8 +144,8 @@ globalThis.__BUILD_MANIFEST = {
     "/ejercicios/ejercicio-2/metodos/[slug]/page": {
       "otherChunks": [
         "static/chunks/34uj27_zmv66t.js",
-        "static/chunks/1xucwbih0mtfa.js",
-        "static/chunks/08l831gqaz6_a.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
         "static/chunks/0rv3z29efv-iz.js"
       ],
       "runtimeModuleIds": [
@@ -155,8 +155,8 @@ globalThis.__BUILD_MANIFEST = {
     "/ejercicios/ejercicio-3/entradas/page": {
       "otherChunks": [
         "static/chunks/34uj27_zmv66t.js",
-        "static/chunks/1xucwbih0mtfa.js",
-        "static/chunks/08l831gqaz6_a.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
         "static/chunks/0rv3z29efv-iz.js"
       ],
       "runtimeModuleIds": [
@@ -166,8 +166,8 @@ globalThis.__BUILD_MANIFEST = {
     "/login/page": {
       "otherChunks": [
         "static/chunks/34uj27_zmv66t.js",
-        "static/chunks/1xucwbih0mtfa.js",
-        "static/chunks/08l831gqaz6_a.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
         "static/chunks/0rv3z29efv-iz.js"
       ],
       "runtimeModuleIds": [
@@ -177,8 +177,8 @@ globalThis.__BUILD_MANIFEST = {
     "/registro/page": {
       "otherChunks": [
         "static/chunks/34uj27_zmv66t.js",
-        "static/chunks/1xucwbih0mtfa.js",
-        "static/chunks/08l831gqaz6_a.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
         "static/chunks/0rv3z29efv-iz.js"
       ],
       "runtimeModuleIds": [

@@ -1,16 +1,5 @@
 {
-  "node": {
-    "4006792bd01bf6d648d84cedd52ac517c8c88c5176": {
-      "workers": {
-        "app/club/clientes/page": {
-          "moduleId": 31256,
-          "async": false
-        }
-      },
-      "filename": "app/club/clientes/actions.ts",
-      "exportedName": "registrarCliente"
-    }
-  },
+  "node": {},
   "edge": {},
   "encryptionKey": "1/fpNIUR+uOccjCjEnI9i2jYYSrSdSdpxDLJROjytR8="
 }

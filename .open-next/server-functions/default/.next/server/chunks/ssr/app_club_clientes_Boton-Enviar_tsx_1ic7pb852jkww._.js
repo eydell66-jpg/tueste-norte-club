@@ -1,3 +1,0 @@
-module.exports=[23902,a=>{"use strict";var b=a.i(87924),c=a.i(35112);a.s(["BotonEnviar",0,function(){let{pending:a}=(0,c.useFormStatus)();return(0,b.jsx)("button",{type:"submit",disabled:a,className:"rounded-lg bg-stone-900 px-6 py-3 font-semibold text-white hover:bg-stone-700 disabled:opacity-50",children:a?"Enviando...":"Registrar cliente"})}])}];
-
-//# sourceMappingURL=app_club_clientes_Boton-Enviar_tsx_1ic7pb852jkww._.js.map

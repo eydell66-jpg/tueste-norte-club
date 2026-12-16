@@ -91,16 +91,16 @@
       "namedRegex": "^/club(?:/)?$"
     },
     {
-      "page": "/club/clientes",
-      "regex": "^/club/clientes(?:/)?$",
-      "routeKeys": {},
-      "namedRegex": "^/club/clientes(?:/)?$"
-    },
-    {
       "page": "/club/pedidos",
       "regex": "^/club/pedidos(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/club/pedidos(?:/)?$"
+    },
+    {
+      "page": "/club/suscripcion",
+      "regex": "^/club/suscripcion(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/club/suscripcion(?:/)?$"
     },
     {
       "page": "/ejercicios/ejercicio-1",
