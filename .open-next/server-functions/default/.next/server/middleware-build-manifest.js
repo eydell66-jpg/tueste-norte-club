@@ -7,9 +7,9 @@ globalThis.__BUILD_MANIFEST = {
     "static/chunks/0cz1d0mv5g_q7.js"
   ],
   "lowPriorityFiles": [
-    "static/JI8LdhGDKDV3KcOg9Q1-j/_buildManifest.js",
-    "static/JI8LdhGDKDV3KcOg9Q1-j/_ssgManifest.js",
-    "static/JI8LdhGDKDV3KcOg9Q1-j/_clientMiddlewareManifest.js"
+    "static/3mhWrK0kNxFXL8R79RY8p/_buildManifest.js",
+    "static/3mhWrK0kNxFXL8R79RY8p/_ssgManifest.js",
+    "static/3mhWrK0kNxFXL8R79RY8p/_clientMiddlewareManifest.js"
   ],
   "rootMainFiles": [
     "static/chunks/34uj27_zmv66t.js",
@@ -87,6 +87,17 @@ globalThis.__BUILD_MANIFEST = {
       ]
     },
     "/club/pedidos/page": {
+      "otherChunks": [
+        "static/chunks/34uj27_zmv66t.js",
+        "static/chunks/2m7z1zbibcxn9.js",
+        "static/chunks/3hcdk62msjux9.js",
+        "static/chunks/0rv3z29efv-iz.js"
+      ],
+      "runtimeModuleIds": [
+        94553
+      ]
+    },
+    "/club/perfil/page": {
       "otherChunks": [
         "static/chunks/34uj27_zmv66t.js",
         "static/chunks/2m7z1zbibcxn9.js",

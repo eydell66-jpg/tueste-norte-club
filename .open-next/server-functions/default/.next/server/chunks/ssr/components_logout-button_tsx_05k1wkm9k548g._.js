@@ -1,0 +1,3 @@
+module.exports=[89130,a=>{"use strict";var b=a.i(87924),c=a.i(50944),d=a.i(92134);a.s(["LogoutButton",0,function(){let a=(0,c.useRouter)();return(0,b.jsx)("button",{onClick:async()=>{await d.f.signOut(),a.push("/login"),a.refresh()},className:"rounded-lg border border-stone-300 px-4 py-2 font-semibold hover:border-amber-800 hover:text-amber-800",children:"Cerrar sesión"})}])}];
+
+//# sourceMappingURL=components_logout-button_tsx_05k1wkm9k548g._.js.map

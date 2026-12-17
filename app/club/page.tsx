@@ -30,6 +30,7 @@ export default function ClubPage() {
             El café de cada mes y cómo va su envío.
           </p>
         </Link>
+        <Link href="/club/perfil"></Link>
       </div>
     </main>
   );

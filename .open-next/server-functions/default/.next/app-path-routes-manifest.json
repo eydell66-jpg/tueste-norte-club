@@ -8,6 +8,7 @@
   "/cafes/page": "/cafes",
   "/club/page": "/club",
   "/club/pedidos/page": "/club/pedidos",
+  "/club/perfil/page": "/club/perfil",
   "/club/suscripcion/page": "/club/suscripcion",
   "/ejercicios/ejercicio-1/page": "/ejercicios/ejercicio-1",
   "/ejercicios/ejercicio-2/metodos/[slug]/page": "/ejercicios/ejercicio-2/metodos/[slug]",
