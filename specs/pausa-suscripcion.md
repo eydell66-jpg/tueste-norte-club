@@ -20,7 +20,8 @@ Que cada socio pueda pausar y reactivar su suscripción, o cambiar de plan, desd
 - Tras pausar o reactivar hay que esperar 48 horas para volver a hacerlo. El botón se deshabilita e indica cuándo se podrá.
 
 ### Cambio de plan
-- El socio puede alternar entre `Plan Descubrimiento` y `Plan Cafetero Serio`.
+- Los planes se llaman `Descubrimiento` y `Cafetero serio`.
+- Si hay un plan pendiente y el socio elige el actual, se cancela el pendiente, sin gastar ni devolver cambios.
 - Máximo 6 cambios por año natural. La página muestra cuántos quedan.
 - Elegir el plan que ya está activo o pendiente no cuenta como cambio.
 - No se puede cambiar de plan con la suscripción pausada.
