@@ -25,6 +25,13 @@ export const clientes = sqliteTable('clientes', {
   fechaAlta: integer('fecha_alta', { mode: 'timestamp' })
     .notNull()
     .$defaultFn(() => new Date()),
+
+  pausadaHasta: integer('pausada_hasta', { mode: 'timestamp' }),
+  ultimoCambioPausa: integer('ultimo_cambio_pausa', { mode: 'timestamp' }),
+  planSiguienteId: integer('plan_siguiente_id').references(() => planes.id),
+  planSiguienteDesde: integer('plan_siguiente_desde', { mode: 'timestamp' }),
+  cambiosPlan: integer('cambios_plan').notNull().default(0),
+  anioCambios: integer('anio_cambios'),
 });
 
 // PEDIDOS MENSUALES
@@ -47,7 +54,8 @@ export const pedidos = sqliteTable('pedidos', {
 
 // RELACIONES ENTRE LAS TABLAS
 export const planesRelations = relations(planes, ({ many }) => ({
-  clientes: many(clientes),
+  clientes: many(clientes, { relationName: 'planActual' }),
+  clientesConPlanSiguiente: many(clientes, { relationName: 'planSiguiente' }),
 }));
 
 export const clientesRelations = relations(clientes, ({ one, many }) => ({
@@ -58,6 +66,12 @@ export const clientesRelations = relations(clientes, ({ one, many }) => ({
   plan: one(planes, {
     fields: [clientes.planId],
     references: [planes.id],
+    relationName: 'planActual',
+  }),
+  planSiguiente: one(planes, {
+    fields: [clientes.planSiguienteId],
+    references: [planes.id],
+    relationName: 'planSiguiente',
   }),
   pedidos: many(pedidos),
 }));

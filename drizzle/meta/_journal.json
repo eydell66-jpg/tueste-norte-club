@@ -8,6 +8,13 @@
       "when": 1797343459596,
       "tag": "0000_acoustic_redwing",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1798576838532,
+      "tag": "0001_dazzling_cassandra_nova",
+      "breakpoints": true
     }
   ]
 }
