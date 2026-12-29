@@ -1,0 +1,3 @@
+module.exports=[41407,a=>{"use strict";var b=a.i(7997);a.s(["default",0,function(){return(0,b.jsx)("main",{className:"min-h-screen bg-stone-50 p-8",children:(0,b.jsx)("p",{className:"animate-pulse text-lg text-stone-600",children:"Cargando las entradas del blog..."})})}])},62338,function(a){a.n(a.i(41407))}];
+
+//# sourceMappingURL=app_ejercicios_ejercicio-3_entradas_loading_tsx_1prcfokazu1k3._.js.map

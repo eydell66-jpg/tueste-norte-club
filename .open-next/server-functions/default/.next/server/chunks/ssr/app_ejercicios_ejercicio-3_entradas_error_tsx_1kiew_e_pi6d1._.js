@@ -1,0 +1,3 @@
+module.exports=[36991,a=>{"use strict";var b=a.i(87924);a.s(["default",0,function({error:a,reset:c}){return(0,b.jsxs)("main",{className:"min-h-screen bg-stone-50 p-8",children:[(0,b.jsx)("h2",{className:"mb-4 text-2xl font-bold text-red-800",children:"Ha ocurrido un error"}),(0,b.jsx)("p",{className:"mb-6 text-stone-700",children:a.message}),(0,b.jsx)("button",{onClick:()=>c(),className:"rounded-lg bg-stone-900 px-5 py-3 text-white",children:"Intentar de nuevo"})]})}])}];
+
+//# sourceMappingURL=app_ejercicios_ejercicio-3_entradas_error_tsx_1kiew_e_pi6d1._.js.map

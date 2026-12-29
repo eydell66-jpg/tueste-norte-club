@@ -1,7 +1,7 @@
 {
   "version": "6",
   "dialect": "sqlite",
-  "id": "a849d882-d527-4482-8709-62b75fba9a4c",
+  "id": "c88f2896-4393-4f50-88d7-a12e5987276f",
   "prevId": "00000000-0000-0000-0000-000000000000",
   "tables": {
     "clientes": {
@@ -55,6 +55,13 @@
           "name": "clientes_email_unique",
           "columns": [
             "email"
+          ],
+          "isUnique": true
+        },
+        "clientes_user_id_unique": {
+          "name": "clientes_user_id_unique",
+          "columns": [
+            "user_id"
           ],
           "isUnique": true
         }

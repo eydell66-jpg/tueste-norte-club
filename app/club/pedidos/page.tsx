@@ -1,53 +1,51 @@
-import { db } from '@/db';
+import { redirect } from "next/navigation";
+import { eq } from "drizzle-orm";
+import { getDb } from "@/db";
+import { clientes, pedidos } from "@/db/schema";
+import { getSession } from "@/lib/session";
 
-export default async function PaginaPedidos() {
-  const listaPedidos = await db.query.pedidos.findMany({
-    with: {
-      cliente: true,
-    },
-  });
+export default async function PedidosPage() {
+  
+  const session = await getSession();
+  if (!session) redirect("/login");
 
-  if (listaPedidos.length === 0) {
-    return (
-      <main className="mx-auto max-w-6xl px-6 py-12">
-        <h1 className="mb-4 text-3xl font-bold">
-          Pedidos del club
-        </h1>
-        <p>Todavía no hay pedidos este mes.</p>
-      </main>
-    );
+  const db = await getDb();
+
+  const [cliente] = await db
+    .select()
+    .from(clientes)
+    .where(eq(clientes.userId, session.user.id))
+    .limit(1);
+
+  if (!cliente) {
+    return <p className="p-6">Tu cuenta aún no tiene ficha de cliente.</p>;
   }
 
+  const misPedidos = await db
+    .select()
+    .from(pedidos)
+    .where(eq(pedidos.clienteId, cliente.id));
+
   return (
-    <main className="mx-auto max-w-6xl px-6 py-12">
-      <h1 className="mb-8 text-3xl font-bold">
-        Pedidos del club
-      </h1>
-
-      <div className="grid gap-4">
-        {listaPedidos.map((pedido) => (
-          <article
-            key={pedido.id}
-            className="rounded-xl border border-stone-200 bg-white p-6 shadow-sm"
-          >
-            <h2 className="text-xl font-bold">
-              {pedido.cliente.nombre}
-            </h2>
-
-            <p className="mt-2 text-stone-600">
-              Café: {pedido.cafe}
-            </p>
-
-            <p className="text-stone-600">
-              Mes: {pedido.mes}
-            </p>
-
-            <p className="mt-2 font-semibold text-amber-900">
-              Estado: {pedido.estado}
-            </p>
-          </article>
-        ))}
-      </div>
+    <main className="mx-auto max-w-3xl px-6 py-10">
+      <h1 className="text-2xl font-bold text-amber-900">Mis pedidos</h1>
+      {misPedidos.length === 0 ? (
+        <p className="mt-4 text-stone-600">Todavía no tienes pedidos.</p>
+      ) : (
+        <ul className="mt-6 flex flex-col gap-3">
+          {misPedidos.map((p) => (
+            <li
+              key={p.id}
+              className="rounded-xl border border-stone-200 bg-white p-4"
+            >
+              <p className="font-semibold">{p.cafe}</p>
+              <p className="text-sm text-stone-600">
+                {p.mes} · {p.estado}
+              </p>
+            </li>
+          ))}
+        </ul>
+      )}
     </main>
   );
 }

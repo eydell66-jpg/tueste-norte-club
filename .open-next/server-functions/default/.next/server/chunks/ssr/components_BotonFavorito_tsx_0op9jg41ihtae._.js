@@ -1,0 +1,3 @@
+module.exports=[19426,a=>{"use strict";var b=a.i(87924),c=a.i(72131);a.s(["default",0,function({nombreCafe:a}){let[d,e]=(0,c.useState)(!1);return(0,b.jsx)("button",{onClick:()=>e(!d),className:"rounded-lg bg-stone-100 px-4 py-2 text-sm font-medium text-stone-800 hover:bg-stone-200 transition",children:d?"★ En favoritos":"☆ Añadir a favoritos"})}])}];
+
+//# sourceMappingURL=components_BotonFavorito_tsx_0op9jg41ihtae._.js.map
