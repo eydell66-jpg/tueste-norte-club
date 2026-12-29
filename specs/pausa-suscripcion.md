@@ -28,8 +28,8 @@ Que cada socio pueda pausar y reactivar su suscripción, o cambiar de plan, desd
 - La página muestra el plan actual y, si hay uno pendiente, el nuevo y su fecha.
 
 ### Fecha de corte
-- Lo hecho hasta el día 25 a las 23:59 afecta al envío del mes siguiente. Después, al del otro mes.
-- Los pedidos ya creados no se modifican.
+- Un cambio de plan hecho hasta el día 25 a las 23:59 (`Europe/Madrid`) entra en vigor el día 1 del mes siguiente. Después, el día 1 del otro mes.
+- La pausa solo cambia el estado de la suscripción. Los pedidos ya creados no se modifican.
 
 ### Errores del backend
 | Caso | Código |
