@@ -10,6 +10,9 @@
 ## Objetivo
 Que cada socio pueda pausar y reactivar su suscripción, o cambiar de plan, desde `/club/suscripcion` sin darse de baja.
 
+### Portada
+- El resumen de la suscripción de la portada muestra el plan real del socio (`Descubrimiento` o `Cafetero serio`), no un texto fijo.
+
 ## Requisitos
 
 ### Pausar y reactivar
