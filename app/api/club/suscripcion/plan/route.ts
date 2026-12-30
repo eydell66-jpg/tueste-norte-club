@@ -234,8 +234,15 @@ export async function POST(request: Request) {
         { status: 409, headers: NO_STORE },
       );
     }
-
-    const realizados = calcularCambiosRealizados(
+      const efectivo = resolverPlanesEfectivos(relectura, ahora);
+    if (
+      efectivo.planPendienteId === planId ||
+      (efectivo.planPendienteId === null && efectivo.planActualId === planId)
+    ) {
+      const estado = await obtenerEstadoSuscripcion(db, session.user.id, ahora);
+      return Response.json(estado, { headers: NO_STORE });
+    }
+      const realizados = calcularCambiosRealizados(
       relectura.cambiosPlan,
       relectura.anioCambios,
       ahora,
@@ -248,16 +255,6 @@ export async function POST(request: Request) {
         { status: 429, headers: NO_STORE },
       );
     }
-
-    const efectivo = resolverPlanesEfectivos(relectura, ahora);
-    if (
-      efectivo.planPendienteId === planId ||
-      (efectivo.planPendienteId === null && efectivo.planActualId === planId)
-    ) {
-      const estado = await obtenerEstadoSuscripcion(db, session.user.id, ahora);
-      return Response.json(estado, { headers: NO_STORE });
-    }
-
     return Response.json(
       { error: "El estado de la suscripción cambió. Vuelve a intentarlo." },
       { status: 409, headers: NO_STORE },
