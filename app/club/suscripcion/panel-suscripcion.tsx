@@ -75,6 +75,7 @@ export function PanelSuscripcion({
       setError("Ha ocurrido un error de conexión. Inténtalo de nuevo.");
     } finally {
       setAccionEnCurso(null);
+      setMostrarConfirmacionPausa(false);
     }
   }
 
