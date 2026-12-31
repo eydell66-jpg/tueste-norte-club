@@ -1,7 +1,15 @@
 import Link from "next/link";
 import SelectorBolsas from "@/components/SelectorBolsas";
+import { getDb } from "@/db";
+import { getSession } from "@/lib/session";
+import { obtenerEstadoSuscripcion } from "@/lib/suscripcion-db";
 
-export default function Inicio() {
+export default async function Inicio() {
+  const session = await getSession();
+  const suscripcion = session
+    ? await obtenerEstadoSuscripcion(await getDb(), session.user.id)
+    : null;
+
   return (
     <main className="mx-auto min-h-screen max-w-6xl px-6 py-12">
 
@@ -24,17 +32,19 @@ export default function Inicio() {
 
         <div className="grid gap-6 md:grid-cols-3">
 
-          <article className="rounded-xl border border-stone-200 bg-white p-6 shadow-sm">
-            <p className="mb-2 text-sm text-stone-500">
-              Tu plan
-            </p>
-            <h3 className="text-xl font-bold text-amber-900">
-              Plan Especialidad
-            </h3>
-            <p className="mt-2 text-sm text-stone-600">
-              Café seleccionado cada mes.
-            </p>
-          </article>
+          {suscripcion ? (
+            <article className="rounded-xl border border-stone-200 bg-white p-6 shadow-sm">
+              <p className="mb-2 text-sm text-stone-500">
+                Tu plan
+              </p>
+              <h3 className="text-xl font-bold text-amber-900">
+                {suscripcion.planActual.nombre}
+              </h3>
+              <p className="mt-2 text-sm text-stone-600">
+                Café seleccionado cada mes.
+              </p>
+            </article>
+          ) : null}
 
           <article className="rounded-xl border border-stone-200 bg-white p-6 shadow-sm">
             <p className="mb-2 text-sm text-stone-500">
